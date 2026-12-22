@@ -5,9 +5,9 @@
 if (!require('pacman')) install.packages('pacman')
 pacman::p_load(ncdf4, snowfall, parallel, Hmisc, devtools)
 
-# Using SPEI package version 1.8.1. Please, note that this will replace any
+# Using SPEI package version 1.9.0. Please, note that this will replace any
 # other version of the SPEI package that you might have installed!
-pak::pak('sbegueria/SPEI@v1.8.1')
+pak::pak('sbegueria/SPEI@v1.9.0')
 
 # A function to efficiently compute the SPEI over a large netCDF file (using
 # multiple cores).
@@ -29,7 +29,7 @@ for (i in c(1:48)) {#  for (i in c(6)) {
 		  title=paste('Global ',i,'-month',
 		            ifelse(i==1,'','s'),' SPEI, z-values, 0.5 degree',sep=''),
 		  comment='Using CRU TS 4.10 precipitation and potential evapotranspiration data',
-	    version='2.13.1',
+	    version='2.13.2',
 		  block=36,
 		  inMask=NA,
 		  tlapse=NA

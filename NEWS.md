@@ -1,5 +1,17 @@
 # SPEIbase changelog
 
+## SPEIbase v2.13.2
+
+### Other changes
+
+* `computeSPEI.R` now installs SPEI package version 1.9.0 instead of 1.8.1.
+  SPEIbase calls `spei()` on one series at a time with the default
+  log-logistic distribution and `ub-pwm` fit, a case that SPEI 1.9.0 leaves
+  unchanged. On 3000 randomly chosen CRU TS cells (1951-2024), SPEI and SPI
+  at time scales of 1, 3, 12 and 48 months were identical with both package
+  versions, including the position of missing values, so the dataset of
+  v2.13.1 does not need to be recomputed.
+
 ## SPEIbase v2.13.1
 
 ### Bug fixes
